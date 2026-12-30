@@ -81,14 +81,17 @@ Project Files
 The project repository can include the Power BI report, Python notebook, SQL queries, and dashboard screenshots. Add each file once it is ready to share.
 
 
-## 📁 Project Structure
+Project Structure
 
-```text
 ecommerce-sales-customer-analytics/
 │
-├── data/
-├── sql/
-├── python/
-├── powerbi/
-├── images/
+├── Images/
+├── 01_kpis.sql
+├── 02_sales_trends.sql
+├── 03_customer_analysis.sql
+├── 04_country_analysis.sql
+├── 05_product_analysis.sql
+├── full_sql_analysis.sql
+├── E-commerce - Sales Analysis.pbix
+├── ecommerce_sales_customer_analytics_cleaned...
 └── README.md
